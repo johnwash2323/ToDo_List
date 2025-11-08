@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif !important;
+}
+
+.container-box{
+    height: 100vh;
+    background:  #1e2031;
+}
+.inp{
+    padding: 50px;
+    background-color: #22253d;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1),
+              inset 1px 1px  5px rgba(0,0,0,0.1);
+    width: 450px;
+}
+.inp h1{
+    color: orangered;
+    padding: 15px;
+}
+.txt{
+    background: rgb(62, 61, 61);
+    border-radius: 20px;
+    padding: 0 ;
+    width: fit-content;
+
+}
+input{
+    background: transparent;
+    color: whitesmoke;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+}
+input::placeholder{
+    color: rgb(210, 203, 203);
+}
+.mybtn{
+    background: orangered;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    border-radius: 20px !important;
+    
+}
+.mybtn:hover{
+    background: rgb(206, 55, 0);
+    color: rgb(201, 195, 195);
+}
+
+.myPara{
+    background-color: #171927;
+    border-radius: 10px;
+    border: 1px solid rgb(172, 172, 172);
+    width: fit-content;
+}
+
+ul,li,span{
+    color: rgb(201, 195, 195);
+}
+ul{
+    width: 100%;
+    max-width: 300px;
+    padding: 0 !important;
+}
+li{
+    width: 100%;
+    list-style-type: none;
+    /* border: 0.5px solid rgb(201, 195, 195); */
+    margin-block: 10px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: #222436;
+    display: flex;
+    box-shadow:  0 0 10px rgba(211, 25, 12, 0.226),
+              inset 1px 1px  5px rgba(215, 8, 8, 0.301);
+}
+
+.btn1{
+    padding: 2px 5px;
+    outline: none;
+    border: none;
+   font-size: medium;
+    background: none;
+    font-weight: 500;
+   
+    
+}
+
+.dltBtn{
+    color: rgb(190, 21, 9);
+    font-size: medium;
+    
+
+}
+.editBtn{
+     color: rgb(7, 142, 29);
+     font-size: medium;
+}
+
+.myinput{
+    max-width: 160px;
+}
+
+i{
+    font-size: x-large;
+}
+
+.divBtn{
+   display: flex;
+   flex-direction: row;
+}
+
+
+@media (max-width: 450px){
+    .inp{
+        padding: 50px 30px;
+    }
+
+    input{
+        max-width: 200px;
+    }
+
+    ul{
+        max-width: 280px;
+    }
+
+    .myinput{
+        max-width: 150px;
+    }
+}
+
+@media (max-width: 361px){
+    .inp{
+        padding: 50px 20px;
+    }
+
+     input{
+        max-width: 170px;
+    }
+}
+
+    
+
+
+
+
